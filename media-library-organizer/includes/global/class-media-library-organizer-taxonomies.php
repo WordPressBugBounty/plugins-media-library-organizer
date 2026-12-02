@@ -213,6 +213,11 @@ class Media_Library_Organizer_Taxonomies {
 	 */
 	public function get_terms_checklist( $post_id, $args, $field_name = false ) {
 
+		// Admin-only helper; frontend media modals reach this too.
+		if ( ! function_exists( 'wp_terms_checklist' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/template.php';
+		}
+
 		// Get checklist HTML.
 		$checklist = wp_terms_checklist( $post_id, $args );
 

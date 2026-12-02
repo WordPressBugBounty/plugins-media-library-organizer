@@ -1,3 +1,11 @@
+#####   Version 2.1.9 (2026-12-01)
+
+- Added a Help panel to make it easier to contact support and find answers
+- Fixed attachment category checklist crashing on frontend media requests
+- Fixed folders reopening after Collapse All during folder search
+- Fixed Find folder showing unrelated folders during nested searches
+- Updated dependencies
+
 #####   Version 2.1.8 (2026-11-16)
 
 - Fixed the folder sidebar disappearing when a rename failed
